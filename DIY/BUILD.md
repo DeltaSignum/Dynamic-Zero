@@ -13,8 +13,6 @@ The parts shown below are the parts used for this build.
 
 Use **SOTAMIA 2" full-range, 4 Ω, 10 W drivers**.
 
-For the basic build, **two drivers connected in series are recommended**.
-
 Different drivers will behave differently.
 
 ![SOTAMIA 2-inch driver](Sotamia-2-inch.jpg)
@@ -141,9 +139,12 @@ For a **Block 4** build, print:
 There is no separate mirrored STL file. Use the **Mirror** function in your
 slicer before printing the mirrored modules.
 
-The required orientation is shown below.
+Arrange the modules as viewed from the front.
 
-![Dynamic Zero Block 4 — normal and mirrored modules](Block4.jpg)
+| Row | Left | Right |
+| --- | --- | --- |
+| Top | Mirrored | Normal |
+| Bottom | Mirrored | Normal |
 
 ### PrusaSlicer reference
 
@@ -204,17 +205,14 @@ The exact number may vary slightly depending on the thickness of the pads.
 ---
 ## 6. Wiring
 
-For the basic configuration, connect **two 4 Ω drivers in series**.
+Check driver polarity and confirm that the total load is within your amplifier's supported range before connecting the array.
 
-Speaker cable is required for the internal connections.
-
-### Block 4
-
-Four modules can be assembled as a **Block 4** configuration.
-
-Connect the four drivers in series as shown below.
-
-![Dynamic Zero Block 4 configuration and wiring](Block4.jpg)
+<!--
+Experimental wiring note. The author recommends trying two 4 Ω drivers in series
+for the basic build. The Block 4 drawing shows two series pairs in parallel.
+The drawing is retained here for reference only.
+![Block 4 wiring reference](Block4.jpg)
+-->
 
 ---
 
