@@ -210,9 +210,12 @@ flowchart TD
 
 Dynamic Zero modules can be combined into larger arrays.
 
-During early experiments, an interaction between individual DZ modules was observed when multiple modules were connected **in series**. The combined system did not behave simply as a collection of independent modules.
-
-This effect is currently experimental and has not yet been systematically characterised.
+<!--
+Experimental observation from the author. With modules connected in series,
+several initial clicks sometimes stopped during playback. A change in load
+sharing between modules is one possible explanation. The cause and any change
+in diaphragm excursion have not been established.
+-->
 
 ---
 
