@@ -17,6 +17,7 @@ Dynamic Zero explores alternative approaches to loudspeaker design. Rather than 
 The architecture is based on Pneumatic Continuity Acoustics (PCA), an acoustic approach founded on pneumatic state continuity between successive half-cycles. Dynamic Zero operates around dual dynamic reference points (+0 and −0), forming a balanced mechanical-pneumatic system rather than a conventional resonant enclosure.
 
 While currently not a commercial product, the project remains open to future practical applications.
+
 ---
 
 > **Core Design Principle:**  
@@ -58,7 +59,7 @@ Current implementations represent experimental prototypes intended for research 
 
 ## Preliminary Measurements
 
-> **Note on this measurement:** TDue to the low SPL of the miniature 2-inch prototype and the measurement distance, this graph should primarily be evaluated in a “binary 1/0” context: confirming the presence or absence of the response rather than its absolute level.
+> **Note on this measurement:** Due to the low SPL of the miniature 2-inch prototype and the measurement distance, this graph should primarily be evaluated in a “binary 1/0” context: confirming the presence or absence of the response rather than its absolute level.
 
 ---
 
@@ -194,20 +195,12 @@ This repository does not ask for belief. It provides an engineering architecture
 
 ## Repository Structure
 
-README.md
-docs/
-    glossary.md
-    theory.md
-    architecture.md
-    measurements.md
-    prototypes.md
-    dz-ice-analogy.md
-cad/
-hardware/
-measurements/
-images/
-DIY/
-    BUILD.md
+- [Design principle](DESIGN_PRINCIPLE.md)
+- [Build guide](DIY/BUILD.md) and [DIY files](DIY/)
+- [Documentation](docs/), including the [glossary](docs/glossary.md) and [theory](docs/theory.md)
+- [CAD files](cad/), [hardware](hardware/) and [software](software/)
+- [Measurements](measurements/) and [observations](observations/)
+- [Images](images/) and [website source](index.html)
 
 ---
 
@@ -232,10 +225,6 @@ Dynamic Zero is an active research project. The architecture continues to evolve
 All concepts, measurements, and conclusions are the author's original work.
 
 ---
-
-## License
-
-Dynamic Zero — © 2026 Mindaugas Mickus / Delta Signum Lab
 
 ## License
 
