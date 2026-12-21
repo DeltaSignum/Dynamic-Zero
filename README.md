@@ -72,7 +72,7 @@ Outdoor measurements (open air, Tenerife) show consistent results.*
 
 ---
 
-# DZ vs. sealed box - SPL and impedance
+## DZ vs. Sealed Box - SPL and Impedance
 
 ![DZ vs. sealed box](images/2026_09_25_SPL_impdc_sealed_vs_DZ_rerrace_2_points.jpg)
 
@@ -120,7 +120,7 @@ The physical explanation for the distance-dependent difference remains under inv
 
 ---
 
-# DZ vs. Sealed Box - Group Delay
+## DZ vs. Sealed Box - Group Delay
 
 ![Dynamic Zero — Group Delay](images/group_delay_dynamic_zero.jpg)
 *Dynamic Zero.*
