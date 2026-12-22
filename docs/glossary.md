@@ -35,8 +35,9 @@ The pneumatic volume in which pressure distribution and air-mass momentum inheri
 
 ---
 
-**DM Delta Compensator (DMDC)**  
-The pneumatic element that allows bidirectional air exchange with the atmosphere. Its proposed role is to compensate for differences between the inherited pneumatic state and the requirements of the new half-cycle. At small excursions it may affect pressure even when little air moves through the opening. See [atmospheric exchange and playback level](state-model.md#atmospheric-exchange-and-playback-level).
+### DM Delta Compensator (DMDC)
+
+The opening through which air can enter or leave the DZ pneumatic network. Its primary purpose is [bidirectional air-mass compensation](../DESIGN_PRINCIPLE.md#atmospheric-mass-balance). At small diaphragm excursions, the DMDC may influence internal pressure even when very little air passes through it. See [atmospheric exchange and playback level](state-model.md#atmospheric-exchange-and-playback-level).
 
 ---
 

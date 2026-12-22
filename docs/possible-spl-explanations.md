@@ -16,7 +16,7 @@ There is a constraint on this explanation. For sinusoidal displacement at a fixe
 
 ## 2. Sound radiated through the compensator
 
-The DM Delta Compensator (DMDC) provides a path for air exchange with the atmosphere. Even if its design purpose is pneumatic balance, the sound it radiates could contribute to the measured SPL. Depending on relative phase, its pressure could reinforce the diaphragm contribution at some frequencies and partially cancel it at others.
+The DM Delta Compensator (DMDC) is designed for [air-mass compensation](../DESIGN_PRINCIPLE.md#atmospheric-mass-balance). Calling its radiation a secondary consequence describes the design intent. The magnitude and phase of its acoustic contribution at the microphone remain unknown. Depending on relative phase, the pressure from the opening could reinforce the diaphragm contribution at some frequencies and partially cancel it at others.
 
 **Test.** Measure both sources with a common phase reference. Account for source geometry and propagation to the 40 cm microphone before comparing their predicted sum with the measured pressure. Closing the DMDC also changes diaphragm loading, so an open-versus-closed comparison alone cannot isolate its radiation.
 

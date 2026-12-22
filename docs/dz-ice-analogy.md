@@ -36,7 +36,11 @@ The analogy of a “reversible turbine” refers to this two-way transfer of mec
 
 The feedback path describes how the pneumatic state can influence subsequent diaphragm motion. The atmospheric opening describes where air can cross the system boundary. Both can operate at the same time. The [working hypothesis](state-model.md#atmospheric-exchange-and-playback-level) is that internal interaction dominates at small excursions and atmospheric exchange becomes more significant as playback level rises.
 
-Even if equal masses of air enter and leave over a complete cycle, the opening can still radiate sound. Establishing its acoustic contribution requires a separate measurement.
+### Compressor analogy
+
+Think of the sound at a compressor intake. You hear it because air moves through the opening. The designer sizes that intake to supply air, even though its sound can be quite noticeable.
+
+The same distinction applies to the DMDC. Its [design purpose](../DESIGN_PRINCIPLE.md#atmospheric-mass-balance) is air-mass compensation. Even if equal masses of air enter and leave over a complete cycle, the opening can still radiate sound. The analogy tells us nothing about how loud that sound is or how it combines with the diaphragm’s output.
 
 ---
 
