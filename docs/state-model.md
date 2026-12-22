@@ -165,6 +165,25 @@ The [subjective assessment of bass balance](theory.md#key-experimental-observati
 
 These tests distinguish a change in airflow from a change in acoustic balance. The perceived change alone cannot establish its cause.
 
+### Falsifiable prediction for second-order memory
+
+**If two different excitation histories lead to the same measured starting conditions, will the same test signal produce different responses?**
+
+For a specified pair of histories, the hypothesis predicts a repeatable difference in the early response that exceeds normal trial-to-trial variation. The stronger prediction is that a model including E(t) can predict this difference on new trials more accurately than a model using M(t) and conventional physical variables alone.
+
+#### Paired-history test
+
+1. **Prepare two histories.** For example, drive the prototype with a continuous tone in A and introduce a brief phase reversal in B. Match duration and input energy, then end both histories with the same short segment. Fix the timing before collecting test data.
+2. **Match the starting conditions.** At the start of the probe, compare diaphragm position and velocity, chamber pressures, airflow, coil temperature and electrical drive. Use the same estimate of M(t) in both conditions within a predefined tolerance. Set tolerances from sensor uncertainty and repeatability. Record which variables remain unmeasured.
+3. **Apply the same probe.** Replay the same terminal-voltage waveform at the same phase. Record the microphone, chamber pressures, diaphragm motion and electrical signals on a common clock. Randomise the trial order and include A–A and B–B repeats to estimate drift and ordinary variability.
+4. **Compare the responses.** One possible primary metric is the RMS difference between time-aligned microphone pressure waveforms over the first three probe cycles. Before testing, specify the probe frequency, comparison window, minimum meaningful difference and number of repeats. Compare A–B differences with the same-history repeats.
+
+#### What would count against the hypothesis?
+
+- If the uncertainty bounds rule out a difference as large as the predefined minimum, the prediction fails for those histories and operating conditions. If the measurements lack that precision, the result is inconclusive.
+- A repeatable difference warrants a search for unmeasured state, including thermal drift, suspension hysteresis and residual pressure gradients. It does not identify E(t) by itself.
+- To test E(t) specifically, define its update rule from the preceding history before examining the test responses. Fit both models on separate training data. If adding E(t) gives no reproducible improvement on held-out histories over a baseline that accounts for conventional effects, retain the simpler model.
+
 ### Experimental Status
 
 Distributed physical memory, momentum heritage, recency decay, mismatch-dependent attenuation, and erasure heritage are currently working hypotheses intended to provide a state-space framework for describing observed DZ behaviour.
