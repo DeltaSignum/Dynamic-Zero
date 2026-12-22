@@ -118,6 +118,8 @@ These results describe separate comparisons at different microphone positions. *
 
 The physical explanation for the distance-dependent difference remains under investigation. No 1 m comparison has been measured.
 
+[Possible explanations for the broadband SPL increase](docs/possible-spl-explanations.md) — Working hypotheses and ways to test them.
+
 ---
 
 ## DZ vs. Sealed Box - Group Delay
