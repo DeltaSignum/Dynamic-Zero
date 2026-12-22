@@ -143,7 +143,9 @@ The sharp fluctuations at very low frequencies are present in both measurements 
 
 ## Key Experimental Observations
 
-- **Subsonic Harmonic Enhancement Effect (SHEE):** An experimentally observed effect in which subsonic excitation is accompanied by enhancement of higher harmonic components within the conventional acoustic reproduction range. This allows human hearing to perceive information originating below the conventional reproduction range, even from a small loudspeaker, producing a perceptual result similar to a DSP “bass enhancer” effect, but arising from the physical acoustic system rather than electronic signal processing. The effect weakens toward the driver's Fs.
+- **Subsonic Harmonic Enhancement Effect (SHEE):** In the DZ prototype, subsonic excitation produced higher harmonics in the audible range. The effect weakened as the input frequency approached the driver's free-air resonance (Fs).
+
+SHEE involves nonlinear harmonic generation. The investigation focuses on the spectral structure of these harmonics and their potential psychoacoustic contribution. One hypothesis is that these harmonics may evoke a sense of low bass similar to the effect of a DSP bass enhancer.
 
 [<img src="observations/SHEE.webp" width="180" alt="Spectrum and spectrogram with several rising harmonic bands">](observations/SHEE.webp)
 
