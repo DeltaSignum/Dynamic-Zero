@@ -34,7 +34,7 @@ The analogy of a “reversible turbine” refers to this two-way transfer of mec
 
 ## 3. Internal Feedback and Atmospheric Exchange
 
-The feedback path describes how the pneumatic state can influence subsequent diaphragm motion. The atmospheric opening describes where air can cross the system boundary. Both can operate at the same time.
+The feedback path describes how the pneumatic state can influence subsequent diaphragm motion. The atmospheric opening describes where air can cross the system boundary. Both can operate at the same time. The [working hypothesis](state-model.md#atmospheric-exchange-and-playback-level) is that internal interaction dominates at small excursions and atmospheric exchange becomes more significant as playback level rises.
 
 Even if equal masses of air enter and leave over a complete cycle, the opening can still radiate sound. Establishing its acoustic contribution requires a separate measurement.
 

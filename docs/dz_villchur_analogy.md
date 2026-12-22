@@ -23,7 +23,9 @@ DZ does not simply replace one air spring with another. Diaphragm-induced
 pressure and displacement are passed through a sequence of functional
 pneumatic elements:
 
-**Diaphragm → DMI → DM Impulser → DM Container → DM Delta Compensator → Atmosphere**
+**Diaphragm → DMI → DM Impulser → DM Container → DM Delta Compensator ↔ Atmosphere**
+
+The final link allows air to move in either direction. How much air passes through it at different playback levels is an [open experimental question](state-model.md#atmospheric-exchange-and-playback-level).
 
 The DMI inevitably contains pneumatic compliance, just as any confined air
 volume does. But in DZ this is only part of the process.
