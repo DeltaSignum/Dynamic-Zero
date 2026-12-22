@@ -140,13 +140,11 @@ In DZ, resonance is not used as a tuning mechanism. Internal resonant modes are 
 
 ### 3. The Dynamic Mass & Resonance Tracking Hypothesis (Fd < Fin)
 
-Conventional Thiele–Small (T/S) theory relies on a fixed free-air driver resonance (Fs), below which diaphragm displacement becomes unconstrained and highly distorted.
+**Fd < Fin is a working hypothesis.** Here, Fin is the frequency of a sinusoidal input and Fd denotes a proposed effective resonance of the coupled driver and pneumatic network under the current operating conditions. Fs denotes the driver's free-air resonance.
 
-DZ introduces the concept of **Dynamic Resonance (Fd)**:
+As Fin decreases, a larger effective mass of air may couple to the diaphragm through the DM Impulser. The question is whether this change could keep Fd below Fin over a finite operating range and help control diaphragm excursion.
 
-- **Fluid Momentum Coupling:** The internal chambers act as an adaptive pneumatic governor. As signal velocity changes, flow inertia through the DM Impulser dynamically alters the effective air mass coupling.
-- **Frequency Tracking (Fd < Fin):** As the incoming signal frequency (Fin) drops, the active moving air mass automatically increases, keeping the system's dynamic resonance Fd continuously below the signal frequency.
-- **Controlled Displacement:** Because Fin constantly remains above Fd, the diaphragm operates in a continuously loaded acoustic regime across all frequencies — eliminating uncontrolled sub-resonant excursion.
+Testing this hypothesis requires a way to estimate Fd independently of Fin and to measure diaphragm motion across frequencies and drive levels. The prototype’s low-frequency limit alone cannot establish resonance tracking or protection against excessive excursion.
 
 ### Why T/S Modelling Does Not Fully Apply to DZ
 
@@ -158,14 +156,18 @@ The DZ hypothesis asks whether the pneumatic load also depends on the state inhe
 
 ### 4. Theoretical Low-Frequency Extension Towards 0 Hz
 
-The Dynamic Zero principle itself does not impose a theoretical lower-frequency boundary. Under idealised conditions, the operating frequency may asymptotically approach 0 Hz.
+**Approaching 0 Hz describes a research direction for future DZ designs. The 2-inch prototype has a finite operating range.**
+
+For the 2-inch prototype, the driver’s free-air resonance was approximately **Fs = 160 Hz**. The project’s estimate of the practical lower operating limit is **Fsys ≈ 37 Hz**. Here, Fsys labels that prototype-specific estimate. It is distinct from the main impedance peak near 170 Hz and from the hypothetical Fd in Section 3. A repeatable measurement criterion for Fsys remains to be defined.
+
+The research question is how far the operating range can extend below Fs with other drivers and pneumatic geometries. This single example establishes no fixed ratio between Fsys and Fs and makes no claim of acoustic output at 0 Hz.
 
 Practical implementations are limited by two distinct constraint layers:
 
 - **Driver constraints:** volumetric air displacement (ΔV), mechanical suspension compliance, and motor linearity.
 - **DZ architecture constraints:** chamber geometry, internal damping, and construction tolerances — all of which affect how precisely the pneumatic network can maintain the intended state continuity.
 
-This theoretical limit highlights the core promise of DZ: low-frequency reproduction is no longer fundamentally limited by the driver's mechanical resonance in a fixed box, but by the engineering precision and physical constraints of the system.
+For each prototype, the practical limit should be reported together with the drive level, fundamental SPL, distortion and diaphragm excursion.
 
 ---
 
