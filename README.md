@@ -190,7 +190,7 @@ This repository does not ask for belief. It provides an engineering architecture
 
 ## Conceptual Analogies
 
-- [ICE ↔ DZ — Closed-Cycle Pneumatic Engine Analogy](docs/dz-ice-analogy.md)
+- [ICE ↔ DZ — Pneumatic Feedback and Timing](docs/dz-ice-analogy.md)
 - [Conceptual Continuity: Villchur → Dynamic Zero](docs/dz_villchur_analogy.md)
 - [Bellows Analogy — Coupled Pneumatic Mass](docs/dz_bellows_analogy.md)
 

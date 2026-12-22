@@ -1,4 +1,4 @@
-# DZ – ICE Analogy: Closed-Cycle Pneumatic Engine Logic
+# DZ – ICE Analogy: Pneumatic Feedback and Timing
 
 ---
 
@@ -8,44 +8,35 @@
 ---
 This analogy is intended to help those familiar with Internal Combustion Engines (ICE) or general mechanical engineering understand the Dynamic Zero (DZ) architecture.
 
-**Core idea:** DZ is not a "box with a speaker". DZ is an internal pneumatic cycle. It is not an open system — it has no "exhaust". Energy circulates in a closed loop, and its components perform functions analogous to an engine cycle.
+**Core idea.** The DZ model proposes that the pressure and air motion left by one half-cycle influence the next. The DM Delta Compensator allows air to move in either direction between the pneumatic network and the atmosphere. Its proposed role is to help balance the pneumatic state. How much sound radiates through this opening remains an open question.
 
 ---
 
 ## 1. Component Analogy (ICE ↔ DZ)
 
-| ICE (Internal Combustion Engine) | DZ (Internal Cycle Engine) | Physical Function |
+| Engine function | DZ counterpart | Proposed role in DZ |
 |---|---|---|
-| 1. Intake | 1. DMI (Dynamic Mass Interchanger) | Collection of energy (air / pressure) into the closed space behind the diaphragm |
-| 2. Compression | 2. DM Impulser | Compression and acceleration of energy through a narrow inertial channel |
-| 3. Power stroke (Combustion) | 3. DM Container | Energy transfer into the working cycle. Maintains phase symmetry (+0 / −0) |
-| 4. Exhaust | ❌ NONE | DZ has no separate exhaust port (no bass-reflex). "Exhaust" energy is collected and returned via reversible interaction between the DMI and the rear diaphragm surface |
-| → EGR (Recirculation) | 4. DM Delta Compensator | Phase stabiliser. Absorbs imbalance and ensures energy returns to the cycle rather than being lost |
+| Intake | Dynamic Mass Interchanger (DMI) | Couples the rear of the diaphragm to the air in the first chamber. |
+| Compression | DM Impulser | Controls the acceleration of air through a narrow channel. |
+| Power stroke | DM Container | Stores and releases energy as the pressure and motion of the air change. |
+| Exhaust | No corresponding stroke | There is no separate step for discarding a spent charge of gas. |
+| Exhaust gas recirculation (EGR) | DM Delta Compensator | The analogy concerns regulation of gas exchange. Air can enter or leave through the compensator. |
 
 ---
 
-## 2. What Does "No Exhaust" and "Reversible DMI Turbine" Mean?
+## 2. What Does “No Exhaust” Mean?
 
-A conventional ICE operates as an open-cycle system: energy is introduced (fuel), work is performed, and residual energy is expelled as heat and exhaust gases. This is why ICE has losses — entropy increases.
+In an engine, the exhaust stroke expels combustion products. In DZ, the diaphragm changes direction every half-cycle. The air behind it exerts a force on the diaphragm, and the direction of energy transfer depends on the relationship between that force and diaphragm velocity.
 
-In DZ there is no separate exhaust channel, because the DMI itself (the rear diaphragm surface) performs the function of a reversible turbine:
-
-- When the diaphragm moves rearward, it collects energy ("intake").
-- When the diaphragm moves forward, it returns that same energy back into the cycle.
-
-This is not "exhaust" — it is an energy exchange point that operates in both directions.
+The analogy of a “reversible turbine” refers to this two-way transfer of mechanical energy. The DMI contains no turbine. The electrical drive supplies the energy radiated as sound and dissipated through losses.
 
 ---
 
-## 3. The Key Difference: Unidirectional vs. Reversible
+## 3. Internal Feedback and Atmospheric Exchange
 
-This is the most fundamental distinction between ICE and DZ:
+The feedback path describes how the pneumatic state can influence subsequent diaphragm motion. The atmospheric opening describes where air can cross the system boundary. Both can operate at the same time.
 
-| ICE | DZ |
-|---|---|
-| Unidirectional flow. Energy enters, expands, and is expelled. It never returns to the source. | Reversible (bidirectional) flow. Energy moves forward and backward, changing direction every half-cycle (+0 / −0). |
-| Rotary motion (crankshaft) | Reciprocating motion (air mass oscillation) |
-| Open thermodynamic cycle (energy is lost) | Closed regenerative cycle (energy is retained and reused) |
+Even if equal masses of air enter and leave over a complete cycle, the opening can still radiate sound. Establishing its acoustic contribution requires a separate measurement.
 
 ---
 
@@ -74,13 +65,11 @@ In both systems, the most critical parameter is timing / phase.
 
 ---
 
-## 6. Warm-Up Time (Compensator Time Constant)
+## 6. Warm-Up Analogy and Observed Recovery
 
-DZ observation: *"Closing the DM Delta Compensator immediately terminates DZ effects. Re-opening requires approximately 4–5 seconds before the system re-establishes its state."*
+In one prototype trial, the DZ effect appeared to stop immediately when the DM Delta Compensator was closed. After reopening, the experimenter estimated that it took **about 4–5 seconds** for the previous behaviour to return. This was a subjective estimate. The interval may depend on several operating and test conditions. Its repeatability and the underlying mechanism remain unverified.
 
-This is not an electronic delay. It is pneumatic inertia time — precisely how long the DZ internal air mass (Impulser / Container) requires to locate the correct phase angle (Turnover Point) and re-enter resonance.
-
-In the ICE analogy, this corresponds to engine warm-up — the time until the reciprocating mass finds its stable operating point.
+The warm-up analogy refers only to the elapsed time. This observation alone cannot establish a compensator time constant, phase locking or a return to resonance.
 
 ---
 
@@ -88,11 +77,11 @@ In the ICE analogy, this corresponds to engine warm-up — the time until the re
 
 | | ICE | DZ |
 |---|---|---|
-| Cycle type | Open-cycle (has exhaust) | Closed-cycle (no exhaust) |
-| Flow direction | Unidirectional | Reversible (bidirectional) |
-| Energy fate | Lost (heat, exhaust gases) | Recirculated (phase feedback) |
-| Drive source | Fuel | Electrical signal + pneumatic inertia + feedback |
-| Timing reference | Fixed ignition angle | Dynamic Turnover Point (+0 / −0) |
+| Cycle | Intake, combustion and exhaust | Internal pneumatic feedback with atmospheric exchange |
+| Flow | Fresh charge enters and combustion products leave | Air can move in both directions through the compensator |
+| Energy transfer | Fuel supplies mechanical work and losses | The diaphragm exchanges energy with the air while the system radiates sound and dissipates energy |
+| Drive source | Fuel | Electrical input to the driver |
+| Timing reference | Ignition relative to piston position | Diaphragm turnover (+0 / −0) |
 
 ---
 
@@ -100,7 +89,7 @@ In the ICE analogy, this corresponds to engine warm-up — the time until the re
 
 > **Delta Signum = Ignition Angle = Turnover Point (+0 / −0)**
 
-The name *Delta Signum* refers directly to this critical timing moment — the point at which change (Δ) acquires direction (Signum). Too early or too late, and the cycle loses coherence. At the right moment, the system stabilises and the cycle becomes self-sustaining.
+The name *Delta Signum* refers directly to this critical timing moment — the point at which change (Δ) acquires direction (Signum). Too early or too late, and the cycle loses coherence. The proposed timing relationship may help maintain a repeatable cycle while the driver remains electrically driven.
 
 ---
 

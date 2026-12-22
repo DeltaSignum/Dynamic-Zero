@@ -4,8 +4,6 @@
 
 ---
 
-# Dynamic Zero --- Design Principle vs. Mechanism Interpretation
-
 > **Important context**
 >
 > Dynamic Zero is an experimental, measurement-driven architecture. The
@@ -111,19 +109,19 @@ The diagram below illustrates the idealised interaction between the inherited pn
 
 ![DZ MOPA analogy — pressure interaction across successive half-cycles](../images/pressure_time_MOPA_deltasignum.jpg)
 
-In an idealised periodic T/2 case:
+For an ideal pressure signal with period $T$ and half-wave symmetry, such as a sinusoid,
 
-\[
-p(t-T/2)=-p(t)
-\]
+$$
+p(t-T/2) = -p(t).
+$$
 
-After pneumatic inversion:
+If the preceding half-cycle is inverted and added at equal amplitude, the idealised sum is
 
-\[
-p(t)+[-p(t-T/2)]=2p(t)
-\]
+$$
+p(t) + \left[-p(t-T/2)\right] = 2p(t).
+$$
 
-This represents an ideal pressure ratio of 2:1, corresponding to approximately +6 dB. This theoretical value cannot be achieved in a real DZ system due to unavoidable losses.
+Doubling the pressure amplitude gives approximately +6 dB relative to one component. This calculation assumes equal amplitudes and exact phase alignment. It does not predict the measured SPL difference between DZ and a sealed enclosure.
 
 ---
 
@@ -150,21 +148,11 @@ DZ introduces the concept of **Dynamic Resonance (Fd)**:
 - **Frequency Tracking (Fd < Fin):** As the incoming signal frequency (Fin) drops, the active moving air mass automatically increases, keeping the system's dynamic resonance Fd continuously below the signal frequency.
 - **Controlled Displacement:** Because Fin constantly remains above Fd, the diaphragm operates in a continuously loaded acoustic regime across all frequencies — eliminating uncontrolled sub-resonant excursion.
 
-> **Note:** Conventional T/S enclosure modelling does not fully characterise DZ behaviour. T/S assumes a linear, time-invariant system with fixed parameters. DZ is a state-dependent, nonlinear system with distributed momentum memory.
-
----
-
 ### Why T/S Modelling Does Not Fully Apply to DZ
 
-The fundamental difference is one of design priority: conventional T/S enclosure modelling is resonance-centred, while DZ is pneumatic-process-centred.
+Thiele–Small (T/S) parameters such as Fs, Vas and Qts characterise the driver in the small-signal regime. Conventional enclosure models provide a baseline for comparing the effects of compliance, moving mass, damping and resonance.
 
-T/S driver parameters (Fs, Vas, Qts, Re, etc.) remain valid for characterising the driver itself. However, conventional T/S enclosure simulation assumes a passive acoustic load. Because DZ actively modifies the working fluid state around the diaphragm, the system cannot be reduced to a simple passive resonance model.
-
-T/S modelling characterises the driver/enclosure system primarily through small-signal parameters, acoustic compliance, moving mass, damping and resonant behaviour. DZ does not deny these effects, nor does it ignore them. Instead, the architecture is designed primarily around the pneumatic state and controlled mass exchange surrounding the radiator. Resonant and wave effects remain present, but they are not the primary mechanism.
-
-Therefore, reducing DZ to chamber volumes and equivalent port lengths can produce a conventional resonant model of the geometry, but it does not necessarily describe the pneumatic behaviour that the design is built around.
-
-DZ also introduces system variables that are not represented directly in the conventional T/S parameter set: the effective front-to-rear interaction area ratio, rear-side restrictions, and state-dependent mass interchange dynamics.
+The DZ hypothesis asks whether the pneumatic load also depends on the state inherited from the preceding half-cycle. The proposed [state model](state-model.md) explores that history. Design variables of interest include the effective front-to-rear interaction area ratio, rear-side restrictions and mass exchange. Measurements are needed to determine which effects require an extension of the baseline model.
 
 ---
 
@@ -222,7 +210,7 @@ in diaphragm excursion have not been established.
 ## Key Experimental Observations
 
 - **Subharmonic behaviour — under investigation:** Possible subharmonic-like behaviour was noted under specific drive conditions. This observation is not confirmed and requires repeated independent measurements before any conclusion can be drawn.
-- **Compensator Time Constant:** Closing the DM Delta Compensator eliminates DZ effects immediately. Re-opening requires approximately 4–5 seconds for the system to re-establish its pneumatic energy state.
+- **Recovery after reopening the compensator.** In one prototype trial, the DZ effect appeared to stop immediately when the DM Delta Compensator was closed. After reopening, the experimenter estimated that it took **about 4–5 seconds** for the previous behaviour to return. This was a subjective estimate. The interval may depend on several operating and test conditions. Its repeatability and the underlying mechanism remain unverified.
 
 ---
 
