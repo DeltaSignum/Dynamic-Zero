@@ -179,7 +179,7 @@ flowchart TD
     B <--> C["DM Impulser"]
     C <--> D["DM Container"]
     D <--> E["DM Delta Compensator"]
-    A --> E
+    A <--> E
 ```
 
 1. **Pneumatic Exchange (DMI):** The Dynamic Mass Interchanger forms the primary exchange interface between the driver diaphragm and the internal DZ pneumatic network, transferring air-mass momentum into and out of the working fluid.
