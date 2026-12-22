@@ -209,7 +209,7 @@ in diaphragm excursion have not been established.
 
 ## Key Experimental Observations
 
-- **Bass balance at higher playback levels.** The project author and a second listener in Belgium both reported that bass became more prominent relative to the rest of the sound as playback level increased. The author recalled the opposite trend in conventional loudspeakers he had used. These are listening impressions. A controlled comparison is needed to determine whether the acoustic balance changes with level and whether [air exchange through the DMDC](state-model.md#atmospheric-exchange-and-playback-level) contributes.
+- **Bass balance at higher playback levels (subjective assessment).** As playback level increases, bass seems to become more prominent relative to the rest of the sound. One possible explanation is a gradual shift from predominantly internal pneumatic interaction towards [greater air exchange with the atmosphere through the DMDC](state-model.md#atmospheric-exchange-and-playback-level).
 - **Subharmonic behaviour — under investigation:** Possible subharmonic-like behaviour was noted under specific drive conditions. This observation is not confirmed and requires repeated independent measurements before any conclusion can be drawn.
 - **Recovery after reopening the compensator.** In one prototype trial, the DZ effect appeared to stop immediately when the DM Delta Compensator was closed. After reopening, the experimenter estimated that it took **about 4–5 seconds** for the previous behaviour to return. This was a subjective estimate. The interval may depend on several operating and test conditions. Its repeatability and the underlying mechanism remain unverified.
 

@@ -158,12 +158,12 @@ The MOPA analogy therefore describes the principle of energy reinforcement, not 
 
 At small diaphragm excursions, the DMDC may already influence internal pressure while very little air passes through its opening in either direction. As playback level rises, the hypothesis is that a growing fraction of the air displaced by the diaphragm moves through the DMDC. The proposed transition depends on the mismatch between the inherited state and the new excitation. No fixed excursion threshold or protective action at Xmax has been established.
 
-The [listening observations](theory.md#key-experimental-observations) motivate two distinct tests at several drive levels.
+The [subjective assessment of bass balance](theory.md#key-experimental-observations) motivates two distinct tests at several drive levels.
 
 1. At each test frequency, compare the air volume passing through the DMDC in each direction per cycle with the diaphragm’s swept volume. Measuring only net flow over a cycle could hide substantial back-and-forth motion.
 2. With the same driver, microphone position and input signal, compare the change in bass SPL relative to a fixed midrange band in DZ and a sealed reference. Track the fundamental separately from the harmonics.
 
-These tests distinguish a change in airflow from a change in acoustic balance. The listening reports alone cannot establish either mechanism.
+These tests distinguish a change in airflow from a change in acoustic balance. The perceived change alone cannot establish its cause.
 
 ### Experimental Status
 
