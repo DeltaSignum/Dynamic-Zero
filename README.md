@@ -181,8 +181,9 @@ This repository does not ask for belief. It provides an engineering architecture
 
 - [Glossary](docs/glossary.md) — Architectural terminology and term definitions
 - [Technical Theory & Framework](docs/theory.md) — Core hypotheses, Fd < Fin, +0/−0 architecture, internal mechanics
-- [Architecture Specification](docs/architecture.md) — Internal chamber specifications
-- [Measurements](docs/measurements.md) — Empirical FR, SPL, and impedance data
+- [Architecture overview](docs/theory.md#executive-overview) — Four functional nodes of the pneumatic network
+- [State model](docs/state-model.md) — Adaptive pneumatic state and distributed physical memory
+- [Preliminary measurements](#preliminary-measurements) — SPL, impedance and group delay
 - [DIY Guide](DIY/BUILD.md) — Components, sourcing, 3D printing, slicer settings, assembly and wiring
 
 ---

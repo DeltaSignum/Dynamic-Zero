@@ -51,5 +51,5 @@ Throughout this documentation, "fluid" refers exclusively to air in motion. Dyna
 ---
 
 *For the full theoretical framework see [docs/theory.md](theory.md).*  
-*For hierarchical architecture see [docs/architecture.md](architecture.md).*  
+*For the four functional nodes, see the [architecture overview](theory.md#executive-overview).*  
 *Delta Signum — [deltasignum.org](https://deltasignum.org)*

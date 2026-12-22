@@ -99,7 +99,7 @@ The retention of fluid (air mass) momentum state between successive half-cycles 
 
 ICMC is a physical property of the coupled chamber network — not an artificial storage mechanism, but a direct consequence of air mass inertia persisting across cycle boundaries.
 
-> **Extended state model:** The distributed physical memory hypothesis, including momentum heritage, mismatch-dependent attenuation, and second-order erasure heritage, is developed separately in [state-space and memory model notes](./architecture.md).
+> **Extended state model:** The distributed physical memory hypothesis, including momentum heritage, mismatch-dependent attenuation, and second-order erasure heritage, is developed separately in [state model and distributed physical memory notes](state-model.md).
 
 ---
 
@@ -252,8 +252,8 @@ The historical path is independent, but the physical idea is continuous: **from 
 ├── README.md
 ├── docs/
 │   ├── theory.md          # Fd tracking & mathematical state-space formulation
-│   ├── architecture.md    # Internal chamber mechanics (DMI, Impulser, Container, Compensator)
-│   └── measurements.md    # Empirical FR, SPL, and impedance measurement sets
+│   ├── glossary.md        # Architectural terminology
+│   └── state-model.md     # Adaptive pneumatic state and distributed physical memory
 ├── cad/                   # 3D-printable STL/STEP files for DZ Modules
 ├── hardware/              # Assembly topology & coupling hardware specifications
 └── images/                # Array topology diagrams, SPL plots, schema
