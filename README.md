@@ -211,7 +211,7 @@ This repository does not ask for belief. It provides an engineering architecture
 Dynamic Zero is the first public project released under the Delta Signum initiative.
 
 🔗 [deltasignum.org](https://deltasignum.org)  
-📬 lab@deltasignum.org
+📬 deltasignumlab@gmail.com
 
 ---
 
