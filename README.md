@@ -18,6 +18,12 @@ The architecture is based on Pneumatic Continuity Acoustics (PCA), an acoustic a
 
 While currently not a commercial product, the project remains open to future practical applications.
 
+## Engineering Summary
+
+- **Prototype** — 2″ driver with a free-air resonance (Fs) of about 160 Hz. The estimated lower operating limit (Fsys) for this prototype is 37 Hz.
+- **Measured response** — At 40 cm, DZ produced up to 10 dB higher low-frequency SPL than the sealed reference, with comparable group delay.
+- **SHEE** — Subsonic excitation produced harmonics in the audible range. Their contribution to perceived bass remains under investigation.
+
 ---
 
 > **Core Design Principle:**  
