@@ -19,11 +19,19 @@ At a solstice, the Sun reaches its northernmost or southernmost declination. Thi
 
 ## Why +0 and −0 instead of +1 and −1?
 
-On a normalized displacement plot, **+1 and −1** tell us how far the diaphragm has travelled from the chosen centre. At those same two extremes, its **velocity is zero**. In DZ, **+0 and −0** label the two opposite turns. The signs distinguish which stroke has just ended. The reversal itself is what we call *Delta Signum*.
+On a normalized displacement plot, **+1 and −1** tell us how far the diaphragm has travelled from the chosen centre. At those same two extremes, its **velocity is zero**. In DZ, **+0 and −0** label the two opposite turns. The signs distinguish which stroke has just ended.
 
 The centre line in the illustration is the midpoint of an idealized stroke. With music, successive turning positions can shift. Their midpoint need not coincide with the position where the diaphragm settles after the input is switched off and the motion dies away.
 
 The [bellows analogy](dz_bellows_analogy.md) explores how the operating reference can shift as the incoming signal interacts with the pneumatic state inherited from the preceding stroke.
+
+## What does Delta Signum mark?
+
+**Delta Signum marks the instant when the direction of the next stroke is already determined, even though the diaphragm is momentarily still.**
+
+At the turn shown here, velocity is zero ($v = 0$), but acceleration is nonzero ($a \ne 0$). Its sign tells us which way the diaphragm will move next. At +0 the diaphragm is about to move in the negative direction. At −0 it is about to move in the positive direction.
+
+In the proposed model, **Dynamic Zero** is the operating condition in which the diaphragm and the pneumatic energy store are optimally coupled. The turning point alone tells us nothing about how close the system is to that optimum.
 
 ## What carries through the turn?
 
@@ -39,4 +47,4 @@ In that case, the mechanical power transferred to the diaphragm, $P = Fv$, chang
 
 *Canary Islands · Christmas 2026*
 
-*By Christmas, the Sun is already heading north again.*
+*At the December solstice, the Sun’s north–south drift is momentarily zero. The next direction is already clear. By Christmas, the Sun is heading north again.*

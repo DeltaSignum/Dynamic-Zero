@@ -16,7 +16,7 @@ The instantaneous diaphragm velocity-turnover states (v = 0) at the transition b
 ---
 
 **Delta Signum**  
-In the DZ model, Delta Signum marks the instant the diaphragm reverses direction. The signs in +0 and −0 distinguish the two turns. Diaphragm velocity is zero at both, while the coupled air may still be moving. See [The Solstice Analogy](dz-solstice-analogy.md).
+The instant at a turning point when the diaphragm is momentarily still, yet its acceleration already indicates the direction of the next stroke. The signs in +0 and −0 distinguish the two turns. Diaphragm velocity is zero at both, while the coupled air may still be moving. See [The Solstice Analogy](dz-solstice-analogy.md).
 
 ---
 
