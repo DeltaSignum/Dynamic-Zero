@@ -8,6 +8,10 @@ One particularly elegant design brought this idea much closer to loudspeaker mec
 
 ## PSA HYbrid Air
 
+![Peugeot 2008 HYbrid Air cutaway with the hydraulic drive exposed beside the front wheel](https://upload.wikimedia.org/wikipedia/commons/1/11/Peugeot_2008_HYbrid_air_SAO_2014_0299.JPG)
+
+*Peugeot 2008 HYbrid Air cutaway, São Paulo International Motor Show, 2014. The blue unit beside the front wheel is the hydraulic motor and pump. [Photograph by Mario Roberto Durán Ortiz (Mariordo)](https://commons.wikimedia.org/wiki/File:Peugeot_2008_HYbrid_air_SAO_2014_0299.JPG), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+
 In 2013, PSA Peugeot Citroën presented **HYbrid Air**. A petrol engine and a hydraulic motor could drive the wheels separately or together. The ingenious part was how the system stored energy between braking and acceleration.
 
 - **Slowing down.** The wheels drove a hydraulic pump. Oil compressed gas in an accumulator. The resistance to compression helped slow the car.
