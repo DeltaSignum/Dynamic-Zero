@@ -75,7 +75,7 @@ Traditional driver topologies operate around a single static mechanical resting 
 
 **Dynamic Zero operates as a fully balanced (bridge-mode) mechanical-pneumatic architecture:**
 
-- **Dual Dynamic Reference Points (+0 and −0):** The system operates around two dynamic phase-equilibrium points (+0 and −0), representing the instantaneous velocity turnover bounds of each half-cycle.
+- **Dual Dynamic Reference Points (+0 and −0):** The system operates around two dynamic phase-equilibrium points (+0 and −0), representing the instantaneous velocity turnover bounds of each half-cycle. See [The Solstice Analogy](dz-solstice-analogy.md) for the distinction between turning points and mid-stroke transit.
 - **Full-Bridge Analogy:** Similar to a balanced audio amplifier splitting swing symmetrically (+6 V / −6 V), DZ treats both half-cycles as fully symmetric active operating regimes.
 - **State-Continuous Pneumatic Mechanism:** The pneumatic network maintains physical continuity between successive half-cycles. The new input therefore interacts with the pneumatic state inherited from the previous motion.
 

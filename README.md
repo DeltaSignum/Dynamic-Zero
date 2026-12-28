@@ -201,6 +201,7 @@ This repository does not ask for belief. It provides an engineering architecture
 - [ICE ↔ DZ — Pneumatic Feedback and Timing](docs/dz-ice-analogy.md)
 - [Conceptual Continuity: Villchur → Dynamic Zero](docs/dz_villchur_analogy.md)
 - [Bellows Analogy — Coupled Pneumatic Mass](docs/dz_bellows_analogy.md)
+- [The Solstice Analogy — Delta Signum](docs/dz-solstice-analogy.md)
 
 ---
 

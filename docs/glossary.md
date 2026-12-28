@@ -15,6 +15,11 @@ The instantaneous diaphragm velocity-turnover states (v = 0) at the transition b
 
 ---
 
+**Delta Signum**  
+In the DZ model, Delta Signum marks the instant the diaphragm reverses direction. The signs in +0 and −0 distinguish the two turns. Diaphragm velocity is zero at both, while the coupled air may still be moving. See [The Solstice Analogy](dz-solstice-analogy.md).
+
+---
+
 **Phase-Zero Interval (PZI)**  
 The transition interval between successive +0 and −0 reference states during which pneumatic-mechanical continuity is maintained across the half-cycle transition. Conceptually, PZI defines the operating region intended to avoid a discontinuous or inactive transition between successive dynamic states.
 

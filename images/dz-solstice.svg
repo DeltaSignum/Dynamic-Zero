@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="940" viewBox="0 0 1600 940">
+<title>Delta Signum — The Solstice Analogy</title>
+<desc>Earth's annual cycle compared with one idealized diaphragm stroke cycle. Solar declination and displacement cross zero at the equinox markers. At both solstice markers, the rate of change reverses. The two diaphragm turning states are labelled plus zero and minus zero.</desc>
+<defs>
+<radialGradient id="bg" cx=".23" cy=".51" r=".8"><stop stop-color="#12263c"/><stop offset=".54" stop-color="#081423"/><stop offset="1" stop-color="#050b15"/></radialGradient>
+<radialGradient id="halo"><stop stop-color="#fff5a3"/><stop offset=".32" stop-color="#ffac32" stop-opacity=".85"/><stop offset=".45" stop-color="#ff8f15" stop-opacity=".24"/><stop offset="1" stop-color="#ff9708" stop-opacity="0"/></radialGradient>
+<radialGradient id="sun" cx=".43" cy=".4" r=".62"><stop stop-color="#fffde1"/><stop offset=".6" stop-color="#ffe89a"/><stop offset=".94" stop-color="#ffb940"/><stop offset="1" stop-color="#fffac2"/></radialGradient>
+<radialGradient id="earth" cx=".25" cy=".23" r=".82"><stop stop-color="#bcfaff"/><stop offset=".44" stop-color="#359dcc"/><stop offset=".85" stop-color="#10496d"/><stop offset="1" stop-color="#071728"/></radialGradient>
+<linearGradient id="stroke"><stop stop-color="#7fdbed"/><stop offset=".23" stop-color="#ffcd75"/><stop offset=".35" stop-color="#ffcd75"/><stop offset=".5" stop-color="#7fdbed"/><stop offset=".66" stop-color="#ffcd75"/><stop offset=".79" stop-color="#ffcd75"/><stop offset="1" stop-color="#7fdbed"/></linearGradient>
+<pattern id="stars" width="367" height="281" patternUnits="userSpaceOnUse"><g fill="#b9daf8" opacity=".39">
+<circle cx="32" cy="48" r="1"/><circle cx="75" cy="110" r=".7"/><circle cx="119" cy="34" r=".8"/><circle cx="251" cy="157" r="1"/><circle cx="224" cy="129" r=".8"/><circle cx="176" cy="87" r=".9"/><circle cx="353" cy="99" r=".65"/><circle cx="245" cy="249" r=".9"/><circle cx="175" cy="219" r=".8"/><circle cx="23" cy="193" r=".65"/><circle cx="94" cy="271" r="1"/><circle cx="299" cy="50" r="1.25"/><circle cx="321" cy="190" r=".7"/><circle cx="70" cy="206" r="1.1"/></g></pattern>
+<g id="world"><circle r="26" fill="url(#earth)"/><path d="M-23 -9Q-19 -16 -12 -19L-5 -14 -9 -8 -2 -5 -5 1 -12 1 -17 -4Z M-6 2L5 4 9 10 1 19 -3 13Z M8 -19L18 -13 21 -4 13 -7 8 -4 4 -10Z" fill="#b1d5bc" opacity=".77"/><path d="M0 -26A26 26 0 0 1 0 26Q-11 0 0 -26" fill="#040d20" opacity=".85"/><circle r="26" fill="none" stroke="#90d5fd" stroke-width="1.4"/></g>
+<path id="arr" d="M-11 -7L10 0 -11 7 -6 0Z"/>
+<g id="zero"><circle r="11" fill="#0c1726" stroke="#ffce78" stroke-width="3"/><circle r="4" fill="#ffce78"/></g>
+<g id="cross"><circle r="8" fill="#091525" stroke="#89e0f3" stroke-width="3"/></g>
+<style>text{font-family:Lato,Arial,sans-serif;fill:#eef5fc;text-anchor:middle}.cap{font-size:19px;letter-spacing:3px;font-weight:bold}.gold{fill:#ffce78}.ice{fill:#8de2ef}.soft{fill:#a1b7ce}.note{font-size:22px}.sign{font-size:47px;font-weight:bold}.label{font-size:24px;font-weight:bold}</style>
+</defs>
+<rect width="1600" height="940" fill="url(#bg)"/><rect width="1600" height="940" fill="url(#stars)"/>
+<text x="69" y="58" class="cap gold" style="text-anchor:start">DELTA SIGNUM</text>
+<text x="1530" y="58" class="cap soft" style="text-anchor:end">DYNAMIC ZERO  /  CONCEPTUAL ANALOGIES</text>
+<text x="65" y="127" font-size="61" font-weight="bold" style="text-anchor:start">The Solstice Analogy</text>
+<path d="M68 162H1532M68 789H1532M687 198V752" stroke="#3b5167" stroke-width="1.5"/>
+<text x="353" y="213" class="cap soft">EARTH’S ORBIT</text>
+<text x="1111" y="213" class="cap soft">DIAPHRAGM DISPLACEMENT</text>
+<g transform="translate(353 487)">
+<circle r="190" fill="none" stroke="#d4ae6e" stroke-width="2"/>
+<circle r="179" fill="none" stroke="#899bad" stroke-width="5" stroke-dasharray="1 11.5"/>
+<g fill="#ffcf7e"><use href="#arr" transform="translate(134.35 -134.35) rotate(-135)"/><use href="#arr" transform="translate(-134.35 -134.35) rotate(135)"/><use href="#arr" transform="translate(-134.35 134.35) rotate(45)"/><use href="#arr" transform="translate(134.35 134.35) rotate(-45)"/></g>
+<circle r="149" fill="url(#halo)"/><circle r="52" fill="url(#sun)"/>
+<use href="#world" transform="translate(0 -190) rotate(-90)"/><use href="#world" transform="translate(-190 0) rotate(180)"/><use href="#world" transform="translate(0 190) rotate(90)"/><use href="#world" transform="translate(190 0)"/>
+</g>
+<text x="353" y="251" class="label gold">June solstice</text>
+<text x="353" y="744" class="label gold">December solstice</text>
+<g class="note ice"><text x="75" y="478">Sept.</text><text x="75" y="506">equinox</text><text x="629" y="478">March</text><text x="629" y="506">equinox</text></g>
+<path d="M775 332H1495M775 642H1495M955 332V487M1315 487V642" stroke="#6d849a" stroke-dasharray="5 8" opacity=".6" fill="none"/>
+<path d="M747 487H1528" stroke-dasharray="9 7" stroke="#8ca7bf" stroke-width="1.8"/><use href="#arr" fill="#8ca7bf" transform="translate(1525 487)"/>
+<text x="1404" y="469" class="note soft">Dynamic reference</text><text x="1512" y="540" class="note soft">time</text>
+<path d="M775 487 C835 405.84 886.25 332 955 332 S1075 405.84 1135 487 S1246.25 642 1315 642 S1435 568.16 1495 487" stroke="url(#stroke)" stroke-width="5" fill="none"/>
+<g fill="#f3f5fa"><use href="#arr" transform="translate(850 393) rotate(-49)"/><use href="#arr" transform="translate(1060 393) rotate(49)"/><use href="#arr" transform="translate(1210 581) rotate(49)"/><use href="#arr" transform="translate(1420 581) rotate(-49)"/></g>
+<use href="#zero" x="955" y="332"/><use href="#zero" x="1315" y="642"/>
+<use href="#cross" x="775" y="487"/><use href="#cross" x="1135" y="487"/><use href="#cross" x="1495" y="487"/>
+<text x="955" y="285" class="sign gold">+0</text><text x="955" y="312" class="note">June · Turnover · v = 0</text>
+<text x="1315" y="703" class="sign gold">−0</text><text x="1315" y="736" class="note">December · Turnover · v = 0</text>
+<g class="note ice"><text x="838" y="529">March</text><text x="838" y="557">Inertial transit</text><text x="1230" y="433">September</text><text x="1230" y="461">Inertial transit</text></g>
+<text x="800" y="854" font-size="39" font-weight="bold">Two solstices. Two zeros. One continuous motion.</text>
+<text x="800" y="902" class="note soft">At each turn, velocity changes sign. The pneumatic state can carry over into the next stroke.</text>
+</svg>
