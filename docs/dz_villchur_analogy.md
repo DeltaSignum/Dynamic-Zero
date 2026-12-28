@@ -1,25 +1,22 @@
 ## Conceptual Continuity: Villchur → Dynamic Zero
 
-Dynamic Zero is not derived from acoustic suspension, and the two systems
-should not be confused mechanically.
+**Villchur gave the air the job of a spring. Dynamic Zero asks whether it can also do the job of a flywheel.**
 
-However, there is a useful conceptual relationship.
+In [Villchur’s acoustic suspension](https://patents.google.com/patent/US2775309A/en), the enclosed air supplies most of the restoring force. Push the diaphragm inward and the air compresses. At the end of the stroke, the diaphragm is momentarily still, but the pressure difference is ready to drive it back.
 
-Villchur's acoustic-suspension principle demonstrated that the air inside a
-loudspeaker enclosure does not have to be treated merely as an unavoidable
-property of the box. It can be assigned a deliberate mechanical function.
+A spring stores energy through deformation. A flywheel stores energy through motion. At the end of a piston stroke, the piston stops for an instant while the flywheel keeps turning.
 
-In acoustic suspension:
+In DZ, the proposed counterpart of the flywheel is the **moving mass of air in the pneumatic network**. When the diaphragm reverses, air in the DM Impulser may still be moving. Its momentum can influence how pressure develops during the next stroke. The analogy concerns inertia. The air can reverse direction, and there is no crankshaft fixing its motion to the diaphragm.
 
-**Air → restoring force (spring)**
+### Two ways to describe the same turn
 
-In Dynamic Zero:
+On a normalized displacement plot, **+1 and −1** mark the extremes of an idealized stroke. The DZ labels **+0 and −0** mark those same instants by the zero velocity of the diaphragm. Each turn starts a new half-cycle with a pneumatic state inherited from the last one.
 
-**Air → working fluid of a pneumatic system**
+Either description works for either enclosure. The [Bi-Engine hypothesis](dz-bi-engine-analogy.md) asks how that inherited motion affects the force on the diaphragm in **both** directions.
 
-The distinction is important.
+### The air path in DZ
 
-DZ does not simply replace one air spring with another. Diaphragm-induced
+Diaphragm-induced
 pressure and displacement are passed through a sequence of functional
 pneumatic elements:
 
@@ -37,15 +34,6 @@ pneumatic impulse presented to the following stages.
 The Container and Delta Compensator then participate in the evolution of
 that pneumatic state before its interaction with the atmosphere.
 
-Therefore, the conceptual relationship can be summarized simply:
-
-> **Villchur: pressure becomes restoring force.**
->
-> **DZ: pressure becomes pneumatic work.**
-
-Or, even more simply:
-
 > **Same air. Another job.**
 
-This is a philosophical continuity, not a claim that Dynamic Zero is an
-acoustic-suspension derivative.
+The connection to acoustic suspension is conceptual. DZ was developed independently.

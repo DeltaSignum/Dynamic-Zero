@@ -40,6 +40,10 @@ Consider a diaphragm moving inward against rising pressure behind it. Suppose th
 | At the turn | Can still be substantial | Zero |
 | Moving outward | Assists motion | Positive |
 
+The other half-cycle gives the **pull** that complements this **push**. If pressure behind the diaphragm falls below the pressure in front, the net pressure force points inward. It can brake the outward stroke and then assist the inward return.
+
+A sealed air spring can do both. The [spring and flywheel analogy](dz_villchur_analogy.md) adds a question specific to the DZ design. How does air still moving in the DM Impulser at one turn affect the timing of the push or pull in the next half-cycle?
+
 The rotary relation $P = \tau \omega$ has a linear counterpart, $P = Fv$. A hydraulic motor can exert torque at zero shaft speed. A pressure difference can exert force at zero diaphragm velocity. Neither condition alone implies maximum torque or force.
 
 ## Where timing matters
