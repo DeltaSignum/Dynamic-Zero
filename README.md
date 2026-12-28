@@ -18,6 +18,19 @@ The architecture is based on Pneumatic Continuity Acoustics (PCA), an acoustic a
 
 While currently not a commercial product, the project remains open to future practical applications.
 
+## The First Question — 1 or 0?
+
+**Does it happen at all?**
+
+We built the miniature 2-inch prototype to look for an observable effect of the Dynamic Zero architecture. With the same driver and input signal, would DZ produce a higher low-frequency sound pressure level than the sealed reference?
+
+- **0** — No increase detectable under the test conditions.
+- **1** — An observable increase worth investigating further.
+
+The comparisons below showed an increase. That observation alone cannot tell us which physical mechanism produced it.
+
+How large is the effect, when does it occur, and what does it mean for efficiency? These questions and performance optimisation belong to the next stages of development.
+
 ## Engineering Summary
 
 - **Prototype** — 2″ driver with a free-air resonance (Fs) of about 160 Hz. The estimated lower operating limit (Fsys) for this prototype is 37 Hz.
@@ -65,7 +78,7 @@ Current implementations represent experimental prototypes intended for research 
 
 ## Preliminary Measurements
 
-> **Note on this measurement:** Due to the low SPL of the miniature 2-inch prototype and the measurement distance, this graph should primarily be evaluated in a “binary 1/0” context: confirming the presence or absence of the response rather than its absolute level.
+> **Reading the Block 4 plots** — Compare the red signal trace with the black noise floor. Where the traces approach each other, background noise limits how accurately we can estimate the prototype’s SPL at the microphone.
 
 ---
 
