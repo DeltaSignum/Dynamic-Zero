@@ -8,7 +8,7 @@ The impression of smaller diaphragm excursion comes from visual observation. No 
 
 ## 1. Pneumatic assistance and braking within each stroke
 
-The “Bi-Engine” idea concerns the timing of the force on the rear of the diaphragm. Pressure left over from the preceding half-cycle might assist motion through mid-stroke, then oppose it as the diaphragm approaches a turning point (+0 or −0). The same pressure could assist the return stroke once the direction reverses.
+The [Bi-Engine hypothesis](dz-bi-engine-analogy.md) concerns the timing of the force on the rear of the diaphragm. Pressure left over from the preceding half-cycle might assist motion through mid-stroke, then oppose it as the diaphragm approaches a turning point (+0 or −0). The same pressure could assist the return stroke once the direction reverses.
 
 There is a constraint on this explanation. For sinusoidal displacement at a fixed frequency, smaller excursion also means lower peak velocity and acceleration. A faster mid-stroke and sharper braking with less travel would require a change in waveform. That could change the harmonics without explaining a larger fundamental.
 
