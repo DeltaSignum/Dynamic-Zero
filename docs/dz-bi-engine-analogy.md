@@ -14,6 +14,10 @@ One particularly elegant design brought this idea much closer to loudspeaker mec
 
 In 2013, PSA Peugeot Citroën presented **HYbrid Air**. A petrol engine and a hydraulic motor could drive the wheels separately or together. The ingenious part was how the system stored energy between braking and acceleration.
 
+![During braking the pump pushes oil into the high-pressure accumulator. At launch the flow reverses through the motor.](../images/psa-hybrid-air-cycle.svg)
+
+*Delta Signum schematic of the two phases relevant to DZ. For the vehicle layout and all four modes (air, petrol, combined and regenerative braking), see the [HYbrid Air infographics published by L’argus in 2014](https://www.largus.fr/actualite-automobile/infographie-psa-hybrid-air-les-quatre-modes-de-fonctionnement-a-la-loupe-4413379.html).*
+
 - **Slowing down.** The wheels drove a hydraulic pump. Oil compressed gas in an accumulator. The resistance to compression helped slow the car.
 - **At a standstill.** The wheels had stopped, yet the gas could remain compressed.
 - **Moving off.** The gas expanded, pushing oil through the hydraulic motor. The motor could deliver torque as the car pulled away, even with the petrol engine off.
