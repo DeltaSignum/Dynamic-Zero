@@ -5,13 +5,80 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Delta Signum · Dynamic Zero</title>
-    <link rel="icon" type="image/svg+xml" href="logo.svg">
+    <link rel="icon" type="image/svg+xml" href="images/logo.svg">
 
+    <script>
+        try {
+            if (localStorage.getItem('ds-theme') === 'light') {
+                document.documentElement.dataset.theme = 'light';
+            }
+        } catch {}
+    </script>
     <style>
+        :root {
+            color-scheme: dark;
+            --bg: #0d1117;
+            --panel: #161b22;
+            --text: #f0f6fc;
+            --muted: #9198a1;
+            --border: #30363d;
+            --link: #58a6ff;
+            --hover: #21262d;
+            --highlight: #152840;
+            --highlight-text: #f0f6fc;
+            --action: #58a6ff;
+            --logo: invert(1);
+        }
+
+        :root[data-theme="light"] {
+            color-scheme: light;
+            --bg: #fcfaf8;
+            --panel: #f3f0ed;
+            --text: #1a1a1a;
+            --muted: #5a5a5a;
+            --border: #cdc9c6;
+            --link: #0969da;
+            --hover: #e7e4e1;
+            --highlight: #1a1a1a;
+            --highlight-text: #fcfaf8;
+            --action: #1a1a1a;
+            --logo: none;
+        }
+
+        #theme-toggle {
+            margin-left: auto;
+            flex: none;
+            width: 44px;
+            height: 44px;
+            border: 1px solid var(--border);
+            border-radius: 50%;
+            background: var(--panel);
+            color: var(--text);
+            cursor: pointer;
+        }
+
+        #theme-toggle:hover { background: var(--hover); }
+        #theme-toggle svg { display: block; margin: auto; }
+        #theme-toggle .moon, [data-theme="light"] #theme-toggle .sun { display: none; }
+        [data-theme="light"] #theme-toggle .moon { display: block; }
+        :focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+        body { overflow-wrap: anywhere; }
+        .brand-logo { filter: var(--logo); }
+        h1 { margin-top: 0.2rem; }
+        @media (max-width: 720px) {
+            .nav { position: relative; }
+            .nav-item { position: static; }
+            .dropdown { right: 0; }
+        }
+        @media (max-width: 390px) {
+            .brand .brand-link { gap: 0.35rem; }
+            .brand h1 { font-size: 1.55rem; }
+        }
+
         body {
             font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-            background: #fcfaf8;
-            color: #1a1a1a;
+            background: var(--bg);
+            color: var(--text);
             max-width: 800px;
             margin: 0 auto;
             padding: 3rem 1.5rem;
@@ -56,11 +123,11 @@
 
         .nav a {
             text-decoration: none;
-            border-bottom: 1px solid #bbb;
+            border-bottom: 1px solid var(--border);
         }
 
         .nav a:hover {
-            border-bottom-color: #1a1a1a;
+            border-bottom-color: var(--text);
         }
 
         .nav-item {
@@ -70,7 +137,7 @@
 
         .nav-trigger {
             cursor: default;
-            border-bottom: 1px solid #bbb;
+            border-bottom: 1px solid var(--border);
         }
 
         .dropdown {
@@ -80,13 +147,14 @@
             left: 0;
             min-width: 210px;
             padding-top: 0.45rem;
-            background: #fcfaf8;
+            background: var(--bg);
             z-index: 1000;
         }
 
         .dropdown-inner {
-            background: #fcfaf8;
-            border: 1px solid #ddd;
+            display: block;
+            background: var(--panel);
+            border: 1px solid var(--border);
             border-radius: 8px;
             padding: 0.45rem 0;
             box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14);
@@ -101,8 +169,8 @@
             letter-spacing: 0;
         }
 
-        .dropdown a:hover {
-            background: #f3f0ed;
+        .dropdown a:hover, .dropdown a:focus-visible {
+            background: var(--hover);
         }
 
         .nav-item:hover .dropdown,
@@ -123,18 +191,18 @@
 
         .sub {
             font-size: 1.1rem;
-            color: #5a5a5a;
+            color: var(--muted);
             margin-bottom: 2rem;
         }
 
         hr {
             border: none;
-            border-top: 1px solid #ddd;
+            border-top: 1px solid var(--border);
             margin: 2rem 0;
         }
 
         .box {
-            background: #f3f0ed;
+            background: var(--panel);
             padding: 1.5rem;
             border-radius: 12px;
             margin: 1.5rem 0;
@@ -161,8 +229,8 @@
         }
 
         .enjoy {
-            background: #1a1a1a;
-            color: #fcfaf8;
+            background: var(--highlight);
+            color: var(--highlight-text);
             padding: 1.6rem;
             border-radius: 12px;
             margin: 2rem 0;
@@ -171,15 +239,15 @@
         }
 
         a {
-            color: #1a1a1a;
+            color: var(--link);
             text-decoration: underline;
             text-underline-offset: 4px;
         }
 
         .btn {
             display: inline-block;
-            background: #1a1a1a;
-            color: #fcfaf8;
+            background: var(--action);
+            color: var(--bg);
             padding: 0.7rem 1.8rem;
             border-radius: 40px;
             text-decoration: none;
@@ -201,13 +269,13 @@
 
         .small {
             font-size: 0.95rem;
-            color: #5a5a5a;
+            color: var(--muted);
         }
 
         .footer {
             margin-top: 4rem;
             font-size: 0.9rem;
-            color: #888;
+            color: var(--muted);
         }
 
         @media (max-width: 520px) {
@@ -239,7 +307,29 @@
             <img class="brand-logo" src="images/logo.svg" alt="Delta Signum logo">
             <h1>Delta Signum</h1>
         </a>
+        <button id="theme-toggle" type="button" hidden>
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+                <path class="moon" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/>
+            </svg>
+        </button>
     </div>
+    <script>
+        const root = document.documentElement;
+        const toggle = document.getElementById('theme-toggle');
+        function updateLabel() {
+            const next = root.dataset.theme === 'light' ? 'dark' : 'light';
+            toggle.title = 'Switch to ' + next + ' theme';
+            toggle.setAttribute('aria-label', toggle.title);
+        }
+        updateLabel();
+        toggle.hidden = false;
+        toggle.addEventListener('click', () => {
+            root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+            updateLabel();
+            try { localStorage.setItem('ds-theme', root.dataset.theme); } catch {}
+        });
+    </script>
 
     <div class="sub">
         Experimental open engineering · Dynamic Zero
